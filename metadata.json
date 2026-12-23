@@ -1,0 +1,6 @@
+{
+  "name": "BASE FIT CLUB",
+  "description": "Premium dark luxury fitness club and personal training center in Thudiyalur, Coimbatore, Tamil Nadu. Strength training, weight loss, functional conditioning, and dedicated coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
